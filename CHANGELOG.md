@@ -1,3 +1,4 @@
 # Changelog
 
 - 2024-03-07: update README with setup instructions
+- 2024-03-12: tweak gas limits in config
