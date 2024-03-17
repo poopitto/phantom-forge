@@ -4,3 +4,4 @@
 - 2024-03-12: tweak gas limits in config
 - 2024-03-16: update license headers
 - 2024-03-17: update contract compiler
+- 2024-03-17: fix mint logic edge case
