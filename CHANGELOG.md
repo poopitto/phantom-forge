@@ -7,3 +7,4 @@
 - 2024-03-17: fix mint logic edge case
 - 2024-03-19: add security notes
 - 2024-03-19: document deployment steps
+- 2024-03-29: update contract compiler
