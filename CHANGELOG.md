@@ -10,3 +10,4 @@
 - 2024-03-29: update contract compiler
 - 2024-04-01: add metadata generation script
 - 2024-04-01: add whitelist merkle verification
+- 2024-04-01: fix nonce handling in mint
