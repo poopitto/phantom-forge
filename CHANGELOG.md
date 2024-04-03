@@ -14,3 +14,4 @@
 - 2024-04-02: reduce contract size
 - 2024-04-03: add collection config
 - 2024-04-03: add .env.example
+- 2024-04-03: add security notes
