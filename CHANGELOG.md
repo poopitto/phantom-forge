@@ -13,3 +13,4 @@
 - 2024-04-01: fix nonce handling in mint
 - 2024-04-02: reduce contract size
 - 2024-04-03: add collection config
+- 2024-04-03: add .env.example
