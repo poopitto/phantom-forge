@@ -15,3 +15,4 @@
 - 2024-04-03: add collection config
 - 2024-04-03: add .env.example
 - 2024-04-03: add security notes
+- 2024-05-03: add opensea metadata fields
