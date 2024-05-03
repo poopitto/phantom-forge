@@ -17,3 +17,4 @@
 - 2024-04-03: add security notes
 - 2024-05-03: add opensea metadata fields
 - 2024-05-03: add batch mint support
+- 2024-05-03: add pinata upload helper
