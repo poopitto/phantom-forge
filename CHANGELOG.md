@@ -21,3 +21,4 @@
 - 2024-05-07: add batch mint support
 - 2024-05-07: wire up wallet connect
 - 2024-05-07: optimize tokenURI loop
+- 2024-05-16: optimize tokenURI loop
