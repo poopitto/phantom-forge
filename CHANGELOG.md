@@ -24,3 +24,4 @@
 - 2024-05-16: optimize tokenURI loop
 - 2024-05-17: document deployment steps
 - 2024-05-17: add CI workflow
+- 2024-05-17: add events for tracking
