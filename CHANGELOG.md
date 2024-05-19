@@ -25,3 +25,4 @@
 - 2024-05-17: document deployment steps
 - 2024-05-17: add CI workflow
 - 2024-05-17: add events for tracking
+- 2024-05-19: configure hardhat network
