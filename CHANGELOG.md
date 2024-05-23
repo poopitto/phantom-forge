@@ -29,3 +29,4 @@
 - 2024-05-19: optimize tokenURI loop
 - 2024-05-19: style landing page
 - 2024-05-22: add batch mint support
+- 2024-05-23: optimize tokenURI loop
