@@ -31,3 +31,4 @@
 - 2024-05-22: add batch mint support
 - 2024-05-23: optimize tokenURI loop
 - 2024-05-25: update contract compiler
+- 2024-05-25: add whitelist merkle verification
