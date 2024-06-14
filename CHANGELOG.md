@@ -33,3 +33,4 @@
 - 2024-05-25: update contract compiler
 - 2024-05-25: add whitelist merkle verification
 - 2024-05-25: add tests for the allowlist
+- 2024-06-14: update README with setup instructions
