@@ -36,3 +36,4 @@
 - 2024-06-14: update README with setup instructions
 - 2024-06-17: add batch mint support
 - 2024-06-17: add CI workflow
+- 2024-06-17: add whitelist merkle verification
