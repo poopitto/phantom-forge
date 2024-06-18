@@ -37,3 +37,4 @@
 - 2024-06-17: add batch mint support
 - 2024-06-17: add CI workflow
 - 2024-06-17: add whitelist merkle verification
+- 2024-06-18: configure hardhat network
