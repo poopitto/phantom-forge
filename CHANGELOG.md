@@ -39,3 +39,4 @@
 - 2024-06-17: add whitelist merkle verification
 - 2024-06-18: configure hardhat network
 - 2024-06-18: configure hardhat network
+- 2024-06-19: reduce contract size
