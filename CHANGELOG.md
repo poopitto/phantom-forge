@@ -41,3 +41,4 @@
 - 2024-06-18: configure hardhat network
 - 2024-06-19: reduce contract size
 - 2024-06-28: add pinata upload helper
+- 2024-07-02: fix mint logic edge case
