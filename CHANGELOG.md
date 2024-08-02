@@ -43,3 +43,4 @@
 - 2024-06-28: add pinata upload helper
 - 2024-07-02: fix mint logic edge case
 - 2024-07-02: update license headers
+- 2024-08-02: add security notes
