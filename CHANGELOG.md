@@ -44,3 +44,4 @@
 - 2024-07-02: fix mint logic edge case
 - 2024-07-02: update license headers
 - 2024-08-02: add security notes
+- 2024-08-05: bump dependency versions
