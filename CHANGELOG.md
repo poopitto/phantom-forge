@@ -47,3 +47,4 @@
 - 2024-08-05: bump dependency versions
 - 2024-08-06: add events for tracking
 - 2024-08-08: refactor contract for gas efficiency
+- 2024-08-08: add initial project scaffold
