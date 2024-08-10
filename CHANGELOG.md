@@ -48,3 +48,4 @@
 - 2024-08-06: add events for tracking
 - 2024-08-08: refactor contract for gas efficiency
 - 2024-08-08: add initial project scaffold
+- 2024-08-10: add tests for the allowlist
