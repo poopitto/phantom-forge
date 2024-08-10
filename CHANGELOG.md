@@ -50,3 +50,4 @@
 - 2024-08-08: add initial project scaffold
 - 2024-08-10: add tests for the allowlist
 - 2024-08-10: update README with setup instructions
+- 2024-08-10: add tests for the allowlist
