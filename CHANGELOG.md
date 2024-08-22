@@ -55,3 +55,4 @@
 - 2024-08-12: bump dependency versions
 - 2024-08-14: fix nonce handling in mint
 - 2024-08-14: fix royalty calculation
+- 2024-08-22: add tests for the allowlist
