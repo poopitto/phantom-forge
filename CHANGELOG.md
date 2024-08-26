@@ -56,3 +56,4 @@
 - 2024-08-14: fix nonce handling in mint
 - 2024-08-14: fix royalty calculation
 - 2024-08-22: add tests for the allowlist
+- 2024-08-26: add frontend skeleton
