@@ -57,3 +57,4 @@
 - 2024-08-14: fix royalty calculation
 - 2024-08-22: add tests for the allowlist
 - 2024-08-26: add frontend skeleton
+- 2024-08-27: tweak gas limits in config
