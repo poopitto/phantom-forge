@@ -59,3 +59,4 @@
 - 2024-08-26: add frontend skeleton
 - 2024-08-27: tweak gas limits in config
 - 2024-09-17: add batch mint support
+- 2024-09-17: add .env.example
